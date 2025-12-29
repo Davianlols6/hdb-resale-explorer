@@ -1,0 +1,38 @@
+# HDB Resale Price data files
+*.duckdb
+*.duckdb.wal
+
+# Don't ignore the combined CSV - needed for the app
+# hdb_resale_combined.csv
+
+# Original CSV files (too large, not needed for deployment)
+ResaleFlatPricesBasedonApprovalDate19901999.csv
+ResaleFlatPricesBasedonApprovalDate2000Feb2012.csv
+ResaleFlatPricesBasedonRegistrationDateFromJan2015toDec2016.csv
+ResaleflatpricesbasedonregistrationdatefromJan2017onwards.csv
+ResaleFlatPricesBasedonRegistrationDateFromMar2012toDec2014.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
